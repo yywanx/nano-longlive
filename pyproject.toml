@@ -14,6 +14,8 @@ dependencies = [
     "einops>=0.8,<0.9",
     "ftfy>=6,<7",
     "sentencepiece>=0.2,<0.3",
+    # diffusers needs it to load the sharded Wan2.2 safetensors.
+    "accelerate>=1.1.1",
     # Only needed to import the official pipeline in scripts/compare_reference.py.
     "omegaconf==2.3.0",
     "torchvision==0.17.2 ; platform_machine == 'x86_64' and sys_platform == 'darwin'",
